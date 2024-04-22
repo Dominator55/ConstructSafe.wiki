@@ -54,3 +54,6 @@ Function that is used in the Copy ribbon button on Non-Conformity form. This scr
 ## generateBuildingReport
 Function that is used in the Generate Report ribbon button on Building form. This script retrieves the entity ID from the primaryControl and calls a bound action.
 
+# Custom Connectors
+## Products
+Very simple custom connectors using mock endpoint. I didn't have time nor need to create an Azure Function or Custom API to go with the connector. I am not very experienced in this but simple functions and connector wouldn't be a problem.
