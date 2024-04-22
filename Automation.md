@@ -31,6 +31,8 @@ This plugin retrieves an environment variable, increments it and saves the value
 ## CopyNonConformity
 The purpose of this action is to take input of ID of Non-Conformity and copy it and all its related entities only with an addition of copy in the name. Unfortunately due to it being more complicated then I've expected and due to time contraint I wasn't able to get this action running correctly. 
 
+# Business Rules
+I am not using any business rules in this solution. Business rules are useful for some simple FE manipulation and are useful because they run even outside of the bounds of forms but I generally don't like mixing them with client-side scripts. If an entity requires more then simple logic, it is recommended to remove all BRs and rewrite them into scripts.
 # Scripts
 All scripts are written in JavaScript. I am using generalisation and parameters where possible. The webresources are divided into folders and managed using Webresource Manager from XRMToolBox.
 
