@@ -1,4 +1,4 @@
-![NetworgTask drawio](https://github.com/Dominator55/ConstructSafe/assets/44665254/8047f6d0-5e5e-4431-999c-ab91003bdb1e)
+![NetworgTask drawio](https://github.com/Dominator55/ConstructSafe/assets/44665254/2de2a4af-0fb1-4044-8f76-670b26ea720e)
 ## Building
 For better managment of Non-Conformities, I have decided to group them under buildings which are under ConstructSafe's management.
 
