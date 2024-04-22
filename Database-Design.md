@@ -1,0 +1,18 @@
+![NetworgTask drawio](https://github.com/Dominator55/ConstructSafe/assets/44665254/8047f6d0-5e5e-4431-999c-ab91003bdb1e)
+## Building
+For better managment of Non-Conformities, I have decided to group them under buildings which are under ConstructSafe's management.
+
+## Non-Conformity
+Normal entity with lookup onto building and timeline control on the form.
+
+## Evidence
+For adding attachments to the Non-Conformities, I've decided to NOT use OOTB attachments on timeline. These attachments are saved directly into the Dataverse, have limited size and can very quickly exhaust the storage of the organization. I've tried to set up a Sharepoint integration which would be one possible option but I wasn't able to get a trial Sharepoint instance because of licensing. In the end I have decided to go with a custom activity entity with a file column. This column uses Azure Blob Storage and therefore doesn't exhaust organizational resources and is scalable. These files can also be conveniently annotated and viewed in the timeline control. 
+
+## Corrective Actions
+For reporting Corrective Actions I have decided to also use activity type entity so all the updates on non-conformities are visible in the timeline.
+
+Only caveat to this architecture decision regarding evidences and corrective actions is that all activities share the same security setting. Therefore if security was of concers, this would need to be clearly communicated with the client
+
+
+
+
