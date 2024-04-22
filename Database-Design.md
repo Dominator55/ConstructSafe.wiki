@@ -18,7 +18,7 @@ For reporting Corrective Actions, I have decided to also use activity type entit
 
 Only caveat to this architecture decision regarding evidence and corrective actions is that all activities share the same security setting. Therefore, if security was of concern, this would need to be clearly communicated to the client.
 
-##Notification
+## Notification
 For notifications, I have decided to use in-app global notifications as described [here](https://learn.microsoft.com/en-us/power-apps/developer/model-driven-apps/clientapi/send-in-app-notifications?tabs=clientapi). These notifications are currently the best way to notify users about the need for their input or attention. As a general rule, I am trying to keep away from email notifications if possible. This entity is used to notify users about changes in Non-Conformities. As described [here](https://github.com/Dominator55/ConstructSafe/wiki/Automation#on-upsert-non-conformity---send-notification).
 
 ## Table design
