@@ -1,4 +1,5 @@
-Hi My name is Dominik Kaláb
+Hi,
+my name is Dominik Kaláb.
 
 I am a Power Platform developer, solution architect and consultant. I have nearly 6 years of experience of developing, designing and maintaining Dynamics 365 and Power Platform solutions.
 
