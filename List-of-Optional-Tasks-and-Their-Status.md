@@ -9,7 +9,7 @@ assigned non-conformities and upload files, and images. - _[Canvas App Documenta
 
 • Create an HTTP-triggered Power Automate flow which will create a Non-Conformity record. - _I think that I've demonstrated my Power Automate competency enough in more complicated flows._
 
-• Create a custom connector and use said connector in Power Automate. - 
+• Create a custom connector and use said connector in Power Automate. - _[custom connectors](https://github.com/Dominator55/ConstructSafe/wiki/Automation#custom-connectors)_
 
 • Create synchronous logic which will copy the nonconformity I am on and copy its child records too such
 as corrective actions or errors. - _not finished [Code Action](https://github.com/Dominator55/ConstructSafe/wiki/Automation#copynonconformity), [Ribbon button JS](https://github.com/Dominator55/ConstructSafe/wiki/Automation#copynonconformity-1)_
