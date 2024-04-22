@@ -1,7 +1,7 @@
 • Overwrite the default on click behavior of a homepage grid to execute custom logic. _- didn't manage due to time constraints_
 
 • Create a simple canvas application which would allow the users to add Corrective Actions to their
-assigned non-conformities and upload files, and images. - _[Canvas App Documentation](https://github.com/Dominator55/ConstructSafe/wiki/Non%E2%80%90Conformities-Managment-Canvas) adding of files and images not done due to time constraints_ 
+assigned non-conformities and upload files, and images. - _[Canvas App Documentation](https://github.com/Dominator55/ConstructSafe/wiki/Non%E2%80%90Conformities-Managment-Canvas), adding of files and images not done due to time constraints_ 
 
 • Create an autonumbering plugin. - _[NonConformityAutonumber](https://github.com/Dominator55/ConstructSafe/wiki/Automation#nonconformityautonumber)_
 
