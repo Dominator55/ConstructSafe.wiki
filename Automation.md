@@ -29,14 +29,26 @@ This plugin retrieves an environment variable, increments it and saves the value
 
 #Code Actions
 ##CopyNonConformity
-The purpose of this action is to take input of ID of Non-Conformity and copy it and all its related entities only with an addition of copy in the name. Unfortunately due to it being more complicated then I've expected and due to time contraint I wasn't able to get this action running correcty. 
+The purpose of this action is to take input of ID of Non-Conformity and copy it and all its related entities only with an addition of copy in the name. Unfortunately due to it being more complicated then I've expected and due to time contraint I wasn't able to get this action running correctly. 
 
 #Scripts
 All scripts are written in JavaScript. I am using generalisation and parameters where possible. The webresources are divided into folders and managed using Webresource Manager from XRMToolBox.
 
 ##generalFunctions
-This library contains 2 simple scripts to demonstrate my capability as a client-side scripts developer.
-###readonlyAfterCreate
-Takes executionContext and an array of fields that should be made read only if the form is not a create form. From my experience very useful for fields that should keep constant value after create. This script is triggered onLoad of building form on field Completation of Construction
+This library contains 2 simple functions to demonstrate my capability as a client-side scripts developer.
+###editableOnCreate
+Takes executionContext and an array of fields that should be made editable if the form is a create form. From my experience very useful for fields that should keep constant value after creation. This script is triggered onLoad of building form on the field Completion of Construction and makes the field editable on create.
 
+###startIsMoreThenEnd and endIsLessThenStart
+These two functions take executionContext and logical names of a start field and an end field. They binds these two fields together and throw inline validations and change values if they are invalid as start and end fields.
+
+##NonConformity formscript
+Just a simple function that shows a field based on optionset value.
+
+##copyNonConformity
+Function that is used in the Copy ribbon button on Non-Conformity form. This script retrieves the entity ID from the primaryControl and calls a bound action.
+
+
+##generateBuildingReport
+Function that is used in the Generate Report ribbon button on Building form. This script retrieves the entity ID from the primaryControl and calls a bound action.
 
