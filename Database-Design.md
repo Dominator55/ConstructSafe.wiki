@@ -2,7 +2,7 @@
 ## Building
 For better managment of Non-Conformities, I have decided to group them under buildings which are under ConstructSafe's management.
 
-The location field could be improved by creating a custom component so show map and handle autocomplete or by using an existing component from PCFGallery.
+The location field could be improved by creating a custom component to show the location on a map and handle autocomplete or by using an existing component from PCFGallery.
 
 ## Non-Conformity
 Normal entity with lookup onto building and timeline control on the form. We are creating activities for this entity to map its progression. We can set statuses and deactivate them as completed.
