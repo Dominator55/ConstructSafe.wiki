@@ -3,7 +3,7 @@
 For better managment of Non-Conformities, I have decided to group them under buildings which are under ConstructSafe's management.
 
 ## Non-Conformity
-Normal entity with lookup onto building and timeline control on the form.
+Normal entity with lookup onto building and timeline control on the form. We are creating activities for this entity to map its progression. We can set statuses and deactivate it as completed.
 
 ## Evidence
 For adding attachments to the Non-Conformities, I've decided to NOT use OOTB attachments on timeline. These attachments are saved directly into the Dataverse, have limited size and can very quickly exhaust the storage of the organization. I've tried to set up a Sharepoint integration which would be one possible option but I wasn't able to get a trial Sharepoint instance because of licensing. In the end I have decided to go with a custom activity entity with a file column. This column uses Azure Blob Storage and therefore doesn't exhaust organizational resources and is scalable. These files can also be conveniently annotated and viewed in the timeline control. 
@@ -14,7 +14,7 @@ For reporting Corrective Actions I have decided to also use activity type entity
 Only caveat to this architecture decision regarding evidence and corrective actions is that all activities share the same security setting. Therefore if security was of concern, this would need to be clearly communicated to the client
 
 ##Notification
-For notifications I have decided to use In App global notifications as described [here](https://learn.microsoft.com/en-us/power-apps/developer/model-driven-apps/clientapi/send-in-app-notifications?tabs=clientapi). These notifications are currently the best way how to notify users about the need for their input or attention. As a general rule, I am trying to keep away from email notifications if possible. This entity is used to notify users about changes in Non-Conformities. As described
+For notifications I have decided to use in app global notifications as described [here](https://learn.microsoft.com/en-us/power-apps/developer/model-driven-apps/clientapi/send-in-app-notifications?tabs=clientapi). These notifications are currently the best way how to notify users about the need for their input or attention. As a general rule, I am trying to keep away from email notifications if possible. This entity is used to notify users about changes in Non-Conformities. As described [here](https://github.com/Dominator55/ConstructSafe/wiki/Automation#on-upsert-non-conformity---send-notification).
 
 ## Table design
 The tables have SVG icons saved in webresources. I've customized the views and forms. All option sets are global because that is usually the best practice. I've also customized the ribbon button through the new interface and for some entities I've customised their Status Reasons. 
