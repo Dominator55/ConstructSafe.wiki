@@ -16,4 +16,5 @@ Only caveat to this architecture decision regarding evidences and corrective act
 ##Notification
 For notifications I have decided to use In App global notifications as described [here](https://learn.microsoft.com/en-us/power-apps/developer/model-driven-apps/clientapi/send-in-app-notifications?tabs=clientapi). These notifications are currently the best way how to notify users about need for their input or attention. As a general rule, I am trying to keep away from email notifications if possible. This entity is used to notify users about changes in Non-Conformities. As described
 
-
+## Table design
+The tables have svg icons saved in webresources. I've customized the views, and forms. All option sets are global, because that is usually the best practice. I've also customized the ribbon button through the new interface and for some entities Status Reasons. 
