@@ -13,6 +13,7 @@ For reporting Corrective Actions I have decided to also use activity type entity
 
 Only caveat to this architecture decision regarding evidences and corrective actions is that all activities share the same security setting. Therefore if security was of concers, this would need to be clearly communicated with the client
 
-
+##Notification
+For notifications I have decided to use In App global notifications as described [here](https://learn.microsoft.com/en-us/power-apps/developer/model-driven-apps/clientapi/send-in-app-notifications?tabs=clientapi). These notifications are currently the best way how to notify users about need for their input or attention. As a general rule, I am trying to keep away from email notifications if possible. This entity is used to notify users about changes in Non-Conformities. As described
 
 
