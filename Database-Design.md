@@ -1,6 +1,7 @@
 _I consider myself proficient in database design and Solution Architecture of Power Platform. I have architected about 4 implementations of Dynamics 365 and Power Platform from simple projects for a few months to over year-long large projects._
 
 ![NetworgTask drawio](https://github.com/Dominator55/ConstructSafe/assets/44665254/2de2a4af-0fb1-4044-8f76-670b26ea720e)
+_A simple ERD diagram demonstrating the entities and database of the solution_
 ## Building
 For a better management of Non-Conformities, I have decided to group them under buildings which are under ConstructSafe's management.
 
